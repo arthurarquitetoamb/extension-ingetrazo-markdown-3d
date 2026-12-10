@@ -98,8 +98,6 @@ The status line reports how long each sync took and which phase was slowest (`pa
 -   Footnotes: the marker is dropped from the running text and the definition renders as `[n] text`.
 -   `<br>` breaks a line; `\*` and other escapes show the symbol literally.
 
-`example.md` shows all of these in one short document.
-
 ## Notes
 
 [](https://github.com/arthurarquitetoamb/extension-ingetrazo-markdown-3d#notes)
